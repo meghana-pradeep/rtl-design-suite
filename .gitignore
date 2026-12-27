@@ -1,0 +1,22 @@
+# Simulation build outputs
+build/
+*.vvp
+*.vcd
+*.lxt
+*.fst
+
+# Tool by-products
+*.log
+*.jou
+*.str
+work/
+transcript
+xsim.dir/
+.Xil/
+obj_dir/
+
+# Editor / OS
+.vscode/
+.idea/
+*~
+.DS_Store
